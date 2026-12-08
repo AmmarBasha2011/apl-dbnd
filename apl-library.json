@@ -1,0 +1,20 @@
+{
+  "name": "dbnd",
+  "package": "dbnd",
+  "version": "1.0.0",
+  "title": "مكتبة dbnd — مكتبة dbnd للغة APL للغة APL",
+  "description": "مكتبة dbnd للغة APL. كلمات عربية للغة APL تلف حزمة dbnd.",
+  "entry": "dbnd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbnd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbnd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbnd"
+}

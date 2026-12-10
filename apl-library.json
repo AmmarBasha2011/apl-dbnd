@@ -3,7 +3,7 @@
  "package": "dbnd",
  "version": "1.0.0",
  "title": "مكتبة dbnd للغة APL",
- "description": "مكتبة dbnd للغة APL. كلمات عربية للغة APL تلف حزمة dbnd.",
+ "description": "تنسيق سير عمل التعلّم الآلي بأسماء عربية: إنشاء التنبيهات وتصفيتها.",
  "entry": "dbnd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
